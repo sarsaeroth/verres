@@ -1,0 +1,12 @@
+# Collected data - never committed
+downloads/
+*.db
+*.db.backup-*
+*.db-journal
+# MaxMind GeoLite2 database (licence forbids redistribution)
+geoip/
+# Local environment
+.env
+.claude/settings.local.json
+__pycache__/
+*.pyc
